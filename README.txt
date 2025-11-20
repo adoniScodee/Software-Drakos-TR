@@ -1,0 +1,3 @@
+Drakos Software - Static Website
+Bu paket Drakos Software için hazırlanmış bir statik web sitesi örneğidir.
+...
